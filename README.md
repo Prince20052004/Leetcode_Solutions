@@ -473,6 +473,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0095-unique-binary-search-trees-ii](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/0096-unique-binary-search-trees) |
 | [0100-same-tree](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/0101-symmetric-tree) |
 | [0222-count-complete-tree-nodes](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/0222-count-complete-tree-nodes) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Tree
@@ -481,6 +482,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0095-unique-binary-search-trees-ii](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/0096-unique-binary-search-trees) |
 | [0100-same-tree](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/0101-symmetric-tree) |
 | [0222-count-complete-tree-nodes](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/0222-count-complete-tree-nodes) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Game Theory
@@ -515,6 +517,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/0101-symmetric-tree) |
 | [0463-island-perimeter](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/0463-island-perimeter) |
 | [1254-number-of-closed-islands](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/1254-number-of-closed-islands) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -577,6 +580,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/0101-symmetric-tree) |
 | [0463-island-perimeter](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/0463-island-perimeter) |
 | [1254-number-of-closed-islands](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/1254-number-of-closed-islands) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
