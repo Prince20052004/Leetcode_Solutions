@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2194-cells-in-a-range-on-an-excel-sheet](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/2194-cells-in-a-range-on-an-excel-sheet) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2262-total-appeal-of-a-string](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/2262-total-appeal-of-a-string) |
+| [2273-find-resultant-array-after-removing-anagrams](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2301-match-substring-after-replacement](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/2301-match-substring-after-replacement) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/2486-append-characters-to-string-to-make-subsequence) |
@@ -159,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2206-divide-array-into-equal-pairs](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/2206-divide-array-into-equal-pairs) |
 | [2216-minimum-deletions-to-make-array-beautiful](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/2216-minimum-deletions-to-make-array-beautiful) |
 | [2256-minimum-average-difference](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/2256-minimum-average-difference) |
+| [2273-find-resultant-array-after-removing-anagrams](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
 | [2295-replace-elements-in-an-array](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/2301-match-substring-after-replacement) |
@@ -235,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2094-finding-3-digit-even-numbers](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/2094-finding-3-digit-even-numbers) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/2206-divide-array-into-equal-pairs) |
 | [2262-total-appeal-of-a-string](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/2262-total-appeal-of-a-string) |
+| [2273-find-resultant-array-after-removing-anagrams](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2295-replace-elements-in-an-array](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/2301-match-substring-after-replacement) |
 | [2516-take-k-of-each-character-from-left-and-right](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/2516-take-k-of-each-character-from-left-and-right) |
@@ -361,6 +364,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2094-finding-3-digit-even-numbers](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/2094-finding-3-digit-even-numbers) |
+| [2273-find-resultant-array-after-removing-anagrams](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2497-maximum-star-sum-of-a-graph](https://github.com/Prince20052004/Leetcode_Solutions/tree/master/2497-maximum-star-sum-of-a-graph) |
